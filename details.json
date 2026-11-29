@@ -1,37 +1,38 @@
 {
   "schema_version": 1,
-  "launcher_version": "2.0.18",
+  "launcher_version": "2.0.19",
   "games": [
     {
       "id": "launcher-update",
       "name": "Launcher update",
-      "version": "2.0.18",
+      "version": "2.0.19",
       "type": "minecraft_java_edition",
       "whitelist": []
     }
   ],
   "launcher_update": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c7303b54c02c880adc5f283ea8cfeec32a435f37/launcher/windows/MacaroonLauncher-2.0.18-Setup.exe",
-    "sha256": "2eb792ec29472b675a306122aedcbe762574a144bc2a38f2bb8fba390b7eaab9",
-    "size": 27748471
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c823ea5876bf8f67a29394813edb1d2316cb2d12/launcher/windows/MacaroonLauncher-2.0.19-Setup.exe",
+    "sha256": "a0c4e40cf843d7d59cdd16cbb10132d431a7abde9edd57c44ac0f4a5ee243208",
+    "size": 27748475
   },
   "launcher_update_v2": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c7303b54c02c880adc5f283ea8cfeec32a435f37/launcher/windows/MacaroonLauncher-2.0.18-Setup.exe",
-    "sha256": "2eb792ec29472b675a306122aedcbe762574a144bc2a38f2bb8fba390b7eaab9",
-    "size": 27748471
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c823ea5876bf8f67a29394813edb1d2316cb2d12/launcher/windows/MacaroonLauncher-2.0.19-Setup.exe",
+    "sha256": "a0c4e40cf843d7d59cdd16cbb10132d431a7abde9edd57c44ac0f4a5ee243208",
+    "size": 27748475
   },
   "launcher_update_linux": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c7303b54c02c880adc5f283ea8cfeec32a435f37/launcher/linux/MacaroonLauncher-2.0.18-linux-x64.tar.gz",
-    "sha256": "20a2aa7859a770db48aa9a576433558efb7e01d96aadc7184306a1a2f429935f",
-    "size": 26097735
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c823ea5876bf8f67a29394813edb1d2316cb2d12/launcher/linux/MacaroonLauncher-2.0.19-linux-x64.tar.gz",
+    "sha256": "32483e713bf03043f814c657e035d558205eb33d14b0dfcb19c577b97996a137",
+    "size": 26103880
   },
   "launcher_update_macos": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c7303b54c02c880adc5f283ea8cfeec32a435f37/launcher/macos/MacaroonLauncher-2.0.18-macos.zip",
-    "sha256": "32c9e7e350e14e1157100063bca1f26a5bd1c2bd998acdb26360fcf75dff6373",
-    "size": 43864000,
-    "version": "2.0.18"
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/c823ea5876bf8f67a29394813edb1d2316cb2d12/launcher/macos/MacaroonLauncher-2.0.19-macos.zip",
+    "sha256": "e860af8d228982fa7df0404b0415ebaf938b25fe1511729c19eb53e50c211790",
+    "size": 43863996,
+    "version": "2.0.19"
   },
   "launcher_notes": [
+    "게임 화면의 '게임 커뮤니티' 화살표 그림자를 더 옅고 부드럽게 바꿨어요.",
     "게임 화면 카드의 탭에 아이콘이 붙었어요. 게시판은 커뮤니티에서 정한 아이콘, 스크린샷은 카메라 아이콘이에요.",
     "스크린샷 탭에서 다른 탭으로 넘어갈 때 사진이 깜박이던 문제를 고쳤어요.",
     "게임 화면의 공지사항 카드에 스크린샷 탭이 생겼어요. 게임에서 F2로 찍은 사진을 바로 모아 보여 줘요.",
@@ -42,7 +43,6 @@
     "맥에서 런처를 응용 프로그램 폴더로 옮기지 않았으면 업데이트 전에 알려 줘요.",
     "런처 설치 폴더가 MacaroonLauncher로 옮겨져요. 바로가기와 작업 표시줄 고정도 함께 따라가요.",
     "게임 폴더 안의 런처 폴더 이름이 .macaroon으로 바뀌어요. 설치된 게임은 다음 실행 때 알아서 옮겨져요.",
-    "게임을 실행하는 동안에도 다른 게임을 설치하고 업데이트할 수 있어요.",
-    "커뮤니티 글쓰기에서 Ctrl+V로 이미지를 바로 붙여 넣을 수 있어요."
+    "게임을 실행하는 동안에도 다른 게임을 설치하고 업데이트할 수 있어요."
   ]
 }
