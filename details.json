@@ -1,37 +1,39 @@
 {
   "schema_version": 1,
-  "launcher_version": "2.0.16",
+  "launcher_version": "2.0.17",
   "games": [
     {
       "id": "launcher-update",
       "name": "Launcher update",
-      "version": "2.0.16",
+      "version": "2.0.17",
       "type": "minecraft_java_edition",
       "whitelist": []
     }
   ],
   "launcher_update": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/2e1ee26c6fd2e042084b8b60d55ca3cc97d991a6/launcher/windows/MacaroonLauncher-2.0.16-Setup.exe",
-    "sha256": "e06aa0abdc8998c1ac45e1dd5e7b9c56ad3caf1a815a9541a869829ea5bdfd36",
-    "size": 27717003
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/40889052a88c874d2c66d86c4cdc25d4ed36ba14/launcher/windows/MacaroonLauncher-2.0.17-Setup.exe",
+    "sha256": "c112faca24bb56658ad30b419d8eae24a5a135e2a905eb3f88755f31111c5ba0",
+    "size": 27748153
   },
   "launcher_update_v2": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/2e1ee26c6fd2e042084b8b60d55ca3cc97d991a6/launcher/windows/MacaroonLauncher-2.0.16-Setup.exe",
-    "sha256": "e06aa0abdc8998c1ac45e1dd5e7b9c56ad3caf1a815a9541a869829ea5bdfd36",
-    "size": 27717003
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/40889052a88c874d2c66d86c4cdc25d4ed36ba14/launcher/windows/MacaroonLauncher-2.0.17-Setup.exe",
+    "sha256": "c112faca24bb56658ad30b419d8eae24a5a135e2a905eb3f88755f31111c5ba0",
+    "size": 27748153
   },
   "launcher_update_linux": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/2e1ee26c6fd2e042084b8b60d55ca3cc97d991a6/launcher/linux/MacaroonLauncher-2.0.16-linux-x64.tar.gz",
-    "sha256": "0a35398ba050887a02356fc783110f316dc65ba15111c4f22fdb514ee29fcd8e",
-    "size": 26072243
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/40889052a88c874d2c66d86c4cdc25d4ed36ba14/launcher/linux/MacaroonLauncher-2.0.17-linux-x64.tar.gz",
+    "sha256": "0c0707cf843aafeeac222763035ef6f58a8da62e0db87f404810b78132abf4eb",
+    "size": 26098042
   },
   "launcher_update_macos": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/2e1ee26c6fd2e042084b8b60d55ca3cc97d991a6/launcher/macos/MacaroonLauncher-2.0.16-macos.zip",
-    "sha256": "d9cac1efd8db37c72142f0219381f2e3c6784b820d5315e9896b7f2c927e405f",
-    "size": 43799011,
-    "version": "2.0.16"
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/40889052a88c874d2c66d86c4cdc25d4ed36ba14/launcher/macos/MacaroonLauncher-2.0.17-macos.zip",
+    "sha256": "44244a597e99c3236809acf1b3f043188fd7b07761b0c3aee9f75055feee7002",
+    "size": 43862719,
+    "version": "2.0.17"
   },
   "launcher_notes": [
+    "게임 화면의 공지사항 카드에 스크린샷 탭이 생겼어요. 게임에서 F2로 찍은 사진을 바로 모아 보여 줘요.",
+    "스크린샷을 크게 띄워 ←/→로 넘겨 보고, 복사하거나 폴더에서 찾을 수 있어요.",
     "왼쪽 위 계정 버튼의 사진 모서리를 테두리와 맞췄어요.",
     "macOS용 런처가 나왔어요. Apple 실리콘과 Intel Mac에서 모두 쓸 수 있어요.",
     "맥에서는 macOS 기본 창 버튼으로 창을 닫고 줄일 수 있어요.",
