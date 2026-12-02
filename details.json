@@ -1,48 +1,42 @@
 {
   "schema_version": 1,
-  "launcher_version": "2.0.20",
+  "launcher_version": "2.0.21",
   "games": [
     {
       "id": "launcher-update",
       "name": "Launcher update",
-      "version": "2.0.20",
+      "version": "2.0.21",
       "type": "minecraft_java_edition",
       "whitelist": []
     }
   ],
   "launcher_update": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/935174793518db9410100123cd26d7c5de076476/launcher/windows/MacaroonLauncher-2.0.20-Setup.exe",
-    "sha256": "474cf402dbecb5a8069cd1667ea9aa889a51004e87de6fa30c431632f5806cc2",
-    "size": 27750104
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/windows/MacaroonLauncher-2.0.21-Setup.exe",
+    "sha256": "22276f75a99c9e23723bebe830174175a8bd2bd5f68b0967350e1762d749f22f",
+    "size": 27796137
   },
   "launcher_update_v2": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/935174793518db9410100123cd26d7c5de076476/launcher/windows/MacaroonLauncher-2.0.20-Setup.exe",
-    "sha256": "474cf402dbecb5a8069cd1667ea9aa889a51004e87de6fa30c431632f5806cc2",
-    "size": 27750104
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/windows/MacaroonLauncher-2.0.21-Setup.exe",
+    "sha256": "22276f75a99c9e23723bebe830174175a8bd2bd5f68b0967350e1762d749f22f",
+    "size": 27796137
   },
   "launcher_update_linux": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/935174793518db9410100123cd26d7c5de076476/launcher/linux/MacaroonLauncher-2.0.20-linux-x64.tar.gz",
-    "sha256": "a9ed2861e81d895230b8025516c1fca1e543684819d54d69253b138870b46da3",
-    "size": 26106666
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/linux/MacaroonLauncher-2.0.21-linux-x64.tar.gz",
+    "sha256": "7ce563b588a6aadeee4d39edf0f0852973ec8dfac0777f8486153e22c931a825",
+    "size": 26153440
   },
   "launcher_update_macos": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/935174793518db9410100123cd26d7c5de076476/launcher/macos/MacaroonLauncher-2.0.20-macos.zip",
-    "sha256": "fe64678fc0e71526e763fc0715517f31818862e0b13301cd751cc542c6a385ea",
-    "size": 43863677,
-    "version": "2.0.20"
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/macos/MacaroonLauncher-2.0.21-macos.zip",
+    "sha256": "47346601f27c093384ea5e13a3b4d087fc65232b0e86bdb851f6f4825fc9770e",
+    "size": 43964198,
+    "version": "2.0.21"
   },
   "launcher_notes": [
-    "로그인에 실패하면 잠시 쉬었다가 다시 시도해요. 계속 재시도하다 Minecraft 로그인이 막히던 문제를 고쳤어요.",
-    "Minecraft 계정이 정지된 경우 앱 문제가 아니라 계정 정지라고 정확히 알려 줘요.",
-    "게임 화면의 '게임 커뮤니티' 화살표 그림자를 더 옅고 부드럽게 바꿨어요.",
-    "게임 화면 카드의 탭에 아이콘이 붙었어요. 게시판은 커뮤니티에서 정한 아이콘, 스크린샷은 카메라 아이콘이에요.",
-    "스크린샷 탭에서 다른 탭으로 넘어갈 때 사진이 깜박이던 문제를 고쳤어요.",
-    "게임 화면의 공지사항 카드에 스크린샷 탭이 생겼어요. 게임에서 F2로 찍은 사진을 바로 모아 보여 줘요.",
-    "스크린샷을 크게 띄워 ←/→로 넘겨 보고, 복사하거나 폴더에서 찾을 수 있어요.",
-    "왼쪽 위 계정 버튼의 사진 모서리를 테두리와 맞췄어요.",
-    "macOS용 런처가 나왔어요. Apple 실리콘과 Intel Mac에서 모두 쓸 수 있어요.",
-    "맥에서는 macOS 기본 창 버튼으로 창을 닫고 줄일 수 있어요.",
-    "맥에서 런처를 응용 프로그램 폴더로 옮기지 않았으면 업데이트 전에 알려 줘요.",
-    "런처 설치 폴더가 MacaroonLauncher로 옮겨져요. 바로가기와 작업 표시줄 고정도 함께 따라가요."
+    "로그인은 이제 로그인 버튼을 눌렀을 때만 해요. 런처를 켜거나 로그인이 만료돼도 저절로 로그인하지 않아요.",
+    "로그인한 상태를 만료될 때까지 기억해서, 런처를 껐다 켜도 로그인 요청을 다시 보내지 않아요.",
+    "로그인에 실패하면 다음 시도까지 기다리는 시간이 점점 늘어나요. 버튼을 여러 번 눌러도 요청이 반복되지 않아요.",
+    "Minecraft 공식 절차대로 게임 보유 여부까지 확인하고, Xbox 성인 인증이나 지역 제한 같은 이유를 정확히 알려 줘요.",
+    "Macaroon 서버에는 Minecraft 토큰을 보내지 않고, Minecraft 세션 확인으로 계정을 확인해요.",
+    "설정 › 런처 정보 › 런처 로그에서 런처 기록을 보고, 복사하고, 파일로 내보낼 수 있어요."
   ]
 }
