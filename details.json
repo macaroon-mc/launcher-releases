@@ -1,42 +1,39 @@
 {
   "schema_version": 1,
-  "launcher_version": "2.0.21",
+  "launcher_version": "2.0.22",
   "games": [
     {
       "id": "launcher-update",
       "name": "Launcher update",
-      "version": "2.0.21",
+      "version": "2.0.22",
       "type": "minecraft_java_edition",
       "whitelist": []
     }
   ],
   "launcher_update": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/windows/MacaroonLauncher-2.0.21-Setup.exe",
-    "sha256": "22276f75a99c9e23723bebe830174175a8bd2bd5f68b0967350e1762d749f22f",
-    "size": 27796137
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/ceb2f7ef86191cb039779fc30eaaf802595c90f8/launcher/windows/MacaroonLauncher-2.0.22-Setup.exe",
+    "sha256": "414a0b1cb0a0eee8882a00f23f2916ea6cacb46196134a909b55da1526023c21",
+    "size": 27864516
   },
   "launcher_update_v2": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/windows/MacaroonLauncher-2.0.21-Setup.exe",
-    "sha256": "22276f75a99c9e23723bebe830174175a8bd2bd5f68b0967350e1762d749f22f",
-    "size": 27796137
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/ceb2f7ef86191cb039779fc30eaaf802595c90f8/launcher/windows/MacaroonLauncher-2.0.22-Setup.exe",
+    "sha256": "414a0b1cb0a0eee8882a00f23f2916ea6cacb46196134a909b55da1526023c21",
+    "size": 27864516
   },
   "launcher_update_linux": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/linux/MacaroonLauncher-2.0.21-linux-x64.tar.gz",
-    "sha256": "7ce563b588a6aadeee4d39edf0f0852973ec8dfac0777f8486153e22c931a825",
-    "size": 26153440
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/ceb2f7ef86191cb039779fc30eaaf802595c90f8/launcher/linux/MacaroonLauncher-2.0.22-linux-x64.tar.gz",
+    "sha256": "bbbc2c502c3aa1e412ba135ac50b37e1c86625e9082e037dbf5ae62ed76e48e5",
+    "size": 26234948
   },
   "launcher_update_macos": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/09990aa132fa720196a492163f2a28b37bd82d5e/launcher/macos/MacaroonLauncher-2.0.21-macos.zip",
-    "sha256": "47346601f27c093384ea5e13a3b4d087fc65232b0e86bdb851f6f4825fc9770e",
-    "size": 43964198,
-    "version": "2.0.21"
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/ceb2f7ef86191cb039779fc30eaaf802595c90f8/launcher/macos/MacaroonLauncher-2.0.22-macos.zip",
+    "sha256": "1eabc98717181a3db12310463e8df6bc303e17cbe5fa57543ea698e400c7dde2",
+    "size": 44136521,
+    "version": "2.0.22"
   },
   "launcher_notes": [
-    "로그인은 이제 로그인 버튼을 눌렀을 때만 해요. 런처를 켜거나 로그인이 만료돼도 저절로 로그인하지 않아요.",
-    "로그인한 상태를 만료될 때까지 기억해서, 런처를 껐다 켜도 로그인 요청을 다시 보내지 않아요.",
-    "로그인에 실패하면 다음 시도까지 기다리는 시간이 점점 늘어나요. 버튼을 여러 번 눌러도 요청이 반복되지 않아요.",
-    "Minecraft 공식 절차대로 게임 보유 여부까지 확인하고, Xbox 성인 인증이나 지역 제한 같은 이유를 정확히 알려 줘요.",
-    "Macaroon 서버에는 Minecraft 토큰을 보내지 않고, Minecraft 세션 확인으로 계정을 확인해요.",
-    "설정 › 런처 정보 › 런처 로그에서 런처 기록을 보고, 복사하고, 파일로 내보낼 수 있어요."
+    "프로필 탭에서 '웹사이트 로그인'을 누르면 Macaroon 사이트가 로그인된 상태로 열려요.",
+    "Macaroon 계정 확인 방식을 바꿨어요. 게임이 실행될 때 받는 플레이어 키로 확인해서, Macaroon 서버는 Mojang이나 Microsoft에 아무것도 묻지 않아요.",
+    "내 스킨 얼굴을 런처가 직접 올려서 사이트와 친구 목록에 보여요."
   ]
 }
