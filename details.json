@@ -1,38 +1,37 @@
 {
   "schema_version": 1,
-  "launcher_version": "2.0.25",
+  "launcher_version": "2.0.26",
   "games": [
     {
       "id": "launcher-update",
       "name": "Launcher update",
-      "version": "2.0.25",
+      "version": "2.0.26",
       "type": "minecraft_java_edition",
       "whitelist": []
     }
   ],
   "launcher_update": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/162ee3201d1b63ae758a2781c1d0d7e99ce69998/launcher/windows/MacaroonLauncher-2.0.25-Setup.exe",
-    "sha256": "eec4aa6e862cd026970528877cdc43f648190fc6c77aaa53e1e6bac389369e10",
-    "size": 35416147
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/7ffba419d2652558a96593b06490ba580b978d58/launcher/windows/MacaroonLauncher-2.0.26-Setup.exe",
+    "sha256": "83d175188a30a079569517b7a11f9178359001b33f2ccf213b7aa5599abaccbc",
+    "size": 35416178
   },
   "launcher_update_v2": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/162ee3201d1b63ae758a2781c1d0d7e99ce69998/launcher/windows/MacaroonLauncher-2.0.25-Setup.exe",
-    "sha256": "eec4aa6e862cd026970528877cdc43f648190fc6c77aaa53e1e6bac389369e10",
-    "size": 35416147
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/7ffba419d2652558a96593b06490ba580b978d58/launcher/windows/MacaroonLauncher-2.0.26-Setup.exe",
+    "sha256": "83d175188a30a079569517b7a11f9178359001b33f2ccf213b7aa5599abaccbc",
+    "size": 35416178
   },
   "launcher_update_linux": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/162ee3201d1b63ae758a2781c1d0d7e99ce69998/launcher/linux/MacaroonLauncher-2.0.25-linux-x64.tar.gz",
-    "sha256": "ff4cf605d3977c05cb04dae37e4afafc1a93135ce44ff87f2cc16af11c98506b",
-    "size": 35914780
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/7ffba419d2652558a96593b06490ba580b978d58/launcher/linux/MacaroonLauncher-2.0.26-linux-x64.tar.gz",
+    "sha256": "a48a5efb690a7b211bccc006c9eba9352d409221fc03bc6fa4cad7107186eee7",
+    "size": 35914906
   },
   "launcher_update_macos": {
-    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/162ee3201d1b63ae758a2781c1d0d7e99ce69998/launcher/macos/MacaroonLauncher-2.0.25-macos.zip",
-    "sha256": "48a7c58014a10dc956c9f7ba99b148a3e9422228a11ee4ff7b8f3e974526d85b",
-    "size": 58243156,
-    "version": "2.0.25"
+    "url": "https://raw.githubusercontent.com/macaroon-mc/launcher-releases/7ffba419d2652558a96593b06490ba580b978d58/launcher/macos/MacaroonLauncher-2.0.26-macos.zip",
+    "sha256": "d8878161f807d980cf9a276a645808b101f8c9340df88c855b5a62a6da6ccc65",
+    "size": 58244960,
+    "version": "2.0.26"
   },
   "launcher_notes": [
-    "모두에게 열린 오리지널 게임은 이제 레일에 저절로 올라오지 않아요. 보고 싶은 게임은 게임 페이지에서 고정해 주세요.",
-    "초대받은 오리지널 게임은 전처럼 레일에 바로 보여요."
+    "게임 커뮤니티에서 운영자의 프로필 사진이 보이지 않던 문제를 고쳤어요."
   ]
 }
